@@ -90,7 +90,7 @@ Still learning, still experimenting, still breaking things—and occasionally fi
 
 ## 🌐 Connect with Me  
 
-🔗 [Portfolio Website](https://krishnaluharuka6.github.io/Portfolio-website/)   
+🔗 [Portfolio Website](https://krishnaluharuka6.github.io/Krishna-s-Portfolio/))   
 📧 Email: krishna.luharuka11@gmail.com 
 
 <p align="">
