@@ -1,5 +1,5 @@
 <h1 align="center"> ҜRISHNΔ LUHΔRUҜΔ </h1>                                                                                                                          
-<h4 align="center"> 🎓 MIT-AI Student | 💻 Teacher | 🛠️ Exploring AI and Research  </h4> 
+<h4 align="center"> 🎓 MIT-AI Student | 💻 Teacher | 🔍 Exploring AI and Research  </h4> 
 <!--  💻 Aspiring Data Scientist -->
 
 
