@@ -1,112 +1,123 @@
-<h1 align="center"> ҜRISHNΔ LUHΔRUҜΔ </h1>                                                                                                                          
-<h4 align="center"> 🎓 MIT-AI Student | 💻 Teacher | 🔍 Exploring AI and Research  </h4> 
-<!--  💻 Aspiring Data Scientist -->
 
+<h1 align="center"> ҜRISHNΔ LUHΔRUҜΔ </h1>
 
-<!-- <table>
-  <tr>
-    <td valign="top" width="900">
-      <p> I’m Krishna, passionate about <strong>Data Science</strong> and continuously exploring how data shapes decisions. With a foundation in <strong>Information Management</strong> and hands-on skills as a <strong>Computer Technician</strong>, I’m now focused on building my journey as a <strong>Data Scientist</strong>.<br><br>
-        🌱 Currently learning: <strong>Python, Pandas, NumPy</strong><br>
-        🎯 Goal: To grow as a <strong>Data Scientist</strong> and work on impactful projects<br>
-        ⚡ Fun fact: I wake up at <strong>5 AM</strong> to learn and code when my mind is fresh!
-      I am currently  exploring hardware side IT world. I code for what the world needs.
-    </td>
-    <td valign="top" width="100">
-      <img width="180" height="180" alt="image" src="https://raw.githubusercontent.com/keshavsingh4522/keshavsingh4522/refs/heads/master/Assets/Monkey_Kid_Coding.gif" />
-    </td>
-  </tr>
-</table> -->
-<br>
-<div>
-
-  <img width="236" height="157" align="right" alt="image" src="https://github.com/user-attachments/assets/de886fe9-6335-42d4-82df-54884b3ba954" />
-
-<p align="left">
-  
-</p>
-<!-- <img width="180" height="180" alt="image" align="right" src="https://raw.githubusercontent.com/keshavsingh4522/keshavsingh4522/refs/heads/master/Assets/Monkey_Kid_Coding.gif" /> -->
-  
-</div> 
- 
-  Skills and Tools: 
-
----
-<p align="left">
-  Data Science & Python Stack
-
-  <img height="30" src="https://cdn.simpleicons.org/numpy?viewbox=auto" alt="NumPy" /> &nbsp;
-  <img height="30" src="https://cdn.simpleicons.org/pandas?viewbox=auto" alt="Pandas" /> &nbsp;
-  <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter Notebook" /> &nbsp;
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" alt="Google Colab" /> &nbsp;
-  <img height="30" src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/microsoft-excel-icon.png" alt="Excel" /> &nbsp;
-  
-  Programming and Web Development
-  
-  <img height="30" src="https://cdn.simpleicons.org/laravel?viewbox=auto" alt="Laravel" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" height="30"/> &nbsp;
-  <img height="30" src="https://cdn.simpleicons.org/javascript?viewbox=auto" alt="JavaScript" /> &nbsp;
-  <img height="30" src="https://cdn.simpleicons.org/bootstrap?viewbox=auto" alt="Bootstrap" /> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" height="30"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3"  height="30"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" height="30"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C"  height="30"/> &nbsp;
-
-  
-  Database, Tools & Platforms
-  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" height="30"/> &nbsp;
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" height="30"/> &nbsp;
-  <img height="30" src="https://cdn.simpleicons.org/github/ffffff?viewbox=auto" alt="GitHub" /> &nbsp;
-  <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" /> &nbsp;
-
-<!--  Hardware & IT
-  
-  🛠️ Computer Assembly and Hardware Troubleshooting &nbsp;
-  🖥️ Installing OS and 🐧Linux/Command Line Basics &nbsp;
-  🌐 Networking Basics &nbsp;
-  💾 Data Backup and Recovery and 🛡️ Basic Security Setup &nbsp;
-  💽 Peripheral Setup & Upgrades &nbsp; -->
-  
-</p>
-
-
----
-
-
-Motto: Fall seven times, Stand up Eight.<br>
-Still learning, still experimenting, still breaking things—and occasionally figuring out why they broke. 😄
-
-<!-- ## 📊 GitHub Stats   
+<h3 align="center">
+  🎓 MIT-AI Student &nbsp;|&nbsp; 📚 Educator &nbsp;|&nbsp; 🔍 AI & Research Explorer
+</h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaluharuka6&theme=tokyonight" alt="krishnaluharuka" height="200"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=krishnaluharuka6&show_icons=true&locale=en&theme=tokyonight" alt="krishnaluharuka" height="200"/> -->
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=krishnaluharuka6&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="krishnaluharuka" height="160" /> -->
+  Exploring the intersection of technology, education, and human understanding.
 </p>
 
+<br>
 
+<div align="center">
+  <img
+    width="230"
+    src="https://github.com/user-attachments/assets/de886fe9-6335-42d4-82df-54884b3ba954"
+    alt="Krishna's profile visual"
+  />
+</div>
 
+<br>
 
-## 🌐 Connect with Me  
+### 👋 A Little About Me
 
-🔗 [Portfolio Website](https://krishnaluharuka6.github.io/Krishna-s-Portfolio/))   
-📧 Email: krishna.luharuka11@gmail.com 
+I'm Krishna, an Information Management graduate currently pursuing a Master's in Information Technology (Artificial Intelligence).
 
-<p align="">
-<a href="https://linkedin.com/in/krishna luharuka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="krishna luharuka" height="30" width="40" /></a>
-<!-- <a href="https://fb.com/krishna luharuka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="krishna luharuka" height="30" width="40" /></a>
-<a href="https://instagram.com/krishna.luharuka11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="krishna.luharuka11" height="30" width="40" /></a> -->
+My interests lie in Artificial Intelligence, Data Science, Natural Language Processing, and the ways technology can contribute to learning and society.
+
+Beyond technology, I enjoy teaching, storytelling, exploring ideas, and making complex concepts easier to understand.
+
+- 🎓 **Currently pursuing:** Master's in Information Technology – AI
+- 📚 **Teaching:** Computer Science and Mathematics
+- 🔍 **Exploring:** Artificial Intelligence, NLP, Data Science & Research
+- 🌱 **Growing in:** Machine Learning, Deep Learning and analytical thinking
+
+<br>
+
+### 💭 A Thought That Keeps Me Going
+
+> Fall seven times, stand up eight.
+
+Still learning, still experimenting, still researching, and slowly connecting the dots between what I learn, what I teach, and what I discover.
+
+<br>
+
+### 🛠️ Skills & Technologies
+
+**AI, Data Science & Research**
+
+<p>
+  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/numpy/013243" alt="NumPy"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas"/>
+  &nbsp;
+  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter"/>
+  &nbsp;
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecolab/googlecolab-original.svg" alt="Google Colab"/>
+  &nbsp;
+  <img height="35" src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/microsoft-excel-icon.png" alt="Microsoft Excel"/>
+</p>
+
+**Web Development & Programming**
+
+<p>
+  <img height="35" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS3"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/php/777BB4" alt="PHP"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/java/ED8B00" alt="Java"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/c/A8B9CC" alt="C"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL"/>
+</p>
+
+**Development Tools & Platforms**
+
+<p>
+  <img height="35" src="https://cdn.simpleicons.org/git/F05032" alt="Git"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/github/181717" alt="GitHub"/>
+  &nbsp;
+  <img height="35" src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt="VS Code"/>
+</p>
+
+<br>
+
+### 🌐 Let's Connect
+
+<p>
+  <a href="https://krishnaluharuka6.github.io/Krishna-s-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2E6B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="mailto:krishna.luharuka11@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 ---
 
+<p align="center">
+  <i>"The greatest skill you can learn is to be kind."</i>
+</p>
 
-
-
-
-
-
-
-
-
+<p align="center">
+  Thanks for stopping by! Keep learning, keep growing. 🌱
+</p>
