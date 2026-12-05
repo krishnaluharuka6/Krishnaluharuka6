@@ -46,10 +46,6 @@ Still learning, still experimenting, still researching, and slowly connecting th
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2E6B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;
-  <a href="mailto:krishna.luharuka11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/krishna-luharuka/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
