@@ -27,12 +27,15 @@ Still learning, still experimenting, still researching, and slowly connecting th
 <br>
 
 
-## 🌱 Skills & Areas of Interest
+## Skills & Tools
 
-- **AI & Data Science:** Python, NumPy, Pandas, Data Analysis
-- **Research & Learning:** Literature Review, Academic Writing, Research Exploration
-- **Teaching & Communication:** Computer Education, Mathematics, Storytelling
-- **Tools:** Jupyter Notebook, Google Colab, VS Code, Git & GitHub
+
+   <img src="https://skillicons.dev/icons?i=python,php,html,css,javascript,bootstrap,mysql" height="40" alt="Programming and Web Development"/> <img src="https://img.icons8.com/?size=100&id=J0SgMWzAxqFj&format=png&color=000000" height="40" alt="JupyterNotebook"/> <img src="https://skillicons.dev/icons?i=vscode,git,github" height="40" alt="AI and Development Tools"/>
+  <img src="https://img.icons8.com/color/48/microsoft-word-2019.png" height="40" alt="Microsoft Word"/>
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="40" alt="Microsoft Excel"/>
+  <img src="https://img.icons8.com/color/48/microsoft-powerpoint-2019.png" height="40" alt="Microsoft PowerPoint"/>
+
+
 
 <br>
 
